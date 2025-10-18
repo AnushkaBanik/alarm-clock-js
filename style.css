@@ -1,0 +1,95 @@
+body {
+  background: #1c273a;
+  color: #fff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: #2a3854;
+  border: 1px solid #4a5a75;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+  max-width: 450px;
+}
+
+h3 {
+  font-size: 2rem;
+  font-weight: 300;
+  margin-bottom: 1rem;
+}
+
+#date {
+  color: #c7d1e0;
+  font-size: 1.2rem;
+}
+
+#time {
+  font-size: 3.5rem;
+  font-weight: bold;
+  color: #00d2ff;
+  letter-spacing: 2px;
+  margin-bottom: 2rem;
+}
+
+.list-inline-item p {
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: #c7d1e0;
+}
+
+select {
+  background: #1c273a;
+  color: #fff;
+  border: 1px solid #4a5a75;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 1rem;
+  margin: 0 5px;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+select:hover {
+  border-color: #00d2ff;
+}
+
+.btn {
+  font-size: 1.1rem;
+  font-weight: 600;
+  padding: 10px 25px;
+  border-radius: 8px;
+  margin-top: 20px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+#start {
+  color: #fff;
+  background-color: #00d2ff;
+  border: 1px solid #00d2ff;
+}
+
+#start:hover {
+  background-color: #00b0e5;
+  border-color: #00b0e5;
+}
+
+#cancel {
+  color: #00d2ff;
+  background-color: transparent;
+  border: 1px solid #00d2ff;
+}
+
+#cancel:hover {
+  color: #1c273a;
+  background-color: #00d2ff;
+}
